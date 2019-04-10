@@ -28,4 +28,4 @@
 These concepts will be relevant to getting this to work properly and most efficiently. Depending on how far you make it with the above steps, we'll discuss these concepts to get the most compact and flexible structure we can out of the patchbay network.
 - Node order
 - Audio busses (`CtkAudio`)
-- Groups (`CtkGroup`); you will find node order much more manageable through the use of groups.
+- Groups (`CtkGroup`); you will find node order much more manageable through the use of groups, as the number of synths/nodes increases.
